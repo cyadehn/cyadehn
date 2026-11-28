@@ -19,13 +19,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 19 November 2026 - To: 26 November 2026
+From: 21 November 2026 - To: 28 November 2026
 
-Ruby            22 hrs 50 mins        █████████████████████▓░░░   86.62 %
-Org             1 hr 55 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   07.33 %
-oil             49 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.11 %
-PowerShell      13 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.88 %
-gitignore       11 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.70 %
+Ruby            17 hrs 58 mins        ████████████████████▓░░░░   82.04 %
+Org             1 hr 22 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.29 %
+oil             49 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.74 %
+YAML            15 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.15 %
+PowerShell      13 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.05 %
 ```
 
 <!--END_SECTION:waka-->
