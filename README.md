@@ -19,13 +19,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 29 November 2026 - To: 06 December 2026
+From: 01 December 2026 - To: 08 December 2026
 
-JavaScript   19 hrs 34 mins        ████████████▓░░░░░░░░░░░░   50.33 %
-Gherkin      7 hrs 19 mins         ████▓░░░░░░░░░░░░░░░░░░░░   18.84 %
-Ruby         5 hrs 10 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.32 %
-Text         2 hrs 16 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.87 %
-oil          1 hr 9 mins           ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.99 %
+JavaScript   12 hrs 13 mins        █████████▒░░░░░░░░░░░░░░░   37.17 %
+Ruby         5 hrs 12 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.81 %
+Gherkin      4 hrs                 ███░░░░░░░░░░░░░░░░░░░░░░   12.19 %
+Org          3 hrs 4 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   09.36 %
+Text         2 hrs 54 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   08.82 %
 ```
 
 <!--END_SECTION:waka-->
