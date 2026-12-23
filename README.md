@@ -9,13 +9,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 14 December 2026 - To: 21 December 2026
+From: 15 December 2026 - To: 22 December 2026
 
-Ruby         8 hrs 52 mins         █████████▒░░░░░░░░░░░░░░░   37.35 %
-Org          4 hrs 54 mins         █████░░░░░░░░░░░░░░░░░░░░   20.65 %
-Gherkin      3 hrs 46 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.90 %
-conf         2 hrs 1 min           ██░░░░░░░░░░░░░░░░░░░░░░░   08.54 %
-CSV          1 hr 1 min            █░░░░░░░░░░░░░░░░░░░░░░░░   04.32 %
+Org          7 hrs 45 mins         ████████▒░░░░░░░░░░░░░░░░   33.63 %
+Ruby         6 hrs 50 mins         ███████▒░░░░░░░░░░░░░░░░░   29.66 %
+Lua          3 hrs 12 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.91 %
+Gherkin      2 hrs 11 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.53 %
+CSV          1 hr 1 min            █░░░░░░░░░░░░░░░░░░░░░░░░   04.45 %
 ```
 
 <!--END_SECTION:waka-->
